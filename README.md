@@ -11,3 +11,8 @@ See site page [here](https://hazendaz.github.io/dependency-plugin-tracker/)
 
 This project is a dependency plugin tracker of libraries I use frequently in various projects.  Its intended to be an alerting of availability of
 new libraries in one place.
+
+## Retired
+
+This repo served legacy purpose of alerting to plugin updates, the hazendaz/base-parent already covers majority of the use case as-is and given renovate usage this is just duplicated
+and unnecessary.
